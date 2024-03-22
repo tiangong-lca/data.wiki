@@ -44,4 +44,4 @@ Besides, we have established an internationally universal life cycle data sharin
 
   Please scan the QR code in the original document for WeChat Official Account information.
   
-  ![WeChat Official Account](wechat.jpg)
+  ![](https://github.com/linancn/TianGong-LCA-Data/blob/main/wechat.jpg)
